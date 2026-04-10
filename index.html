@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'self';">
+    <title>STRAT.IA Technologies - Data Intelligence & AI Laboratory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/STRAT.IA.png" type="image/png">
+</head>
+<body>
+    <header id="header" class="section">
+        <div class="container">
+            <div class="logo-container">
+                <img src="img/STRAT.IA BN.png" alt="STRAT.IA Technologies Logo" class="logo">
+                <p class="tagline">Transforming data complexity into strategic clarity</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="whitepapers" class="section">
+            <div class="container">
+                <h2 class="section-title">Publicaciones</h2>
+                <div class="whitepapers-grid">
+                    <!-- Whitepaper cards will be populated here -->
+                    <article class="whitepaper-card">
+                        <h3 class="whitepaper-title">Predictor Electoral</h3>
+                        <p class="whitepaper-description">Modelo Bayesiano Híbrido para Predicción de Primera Vuelta Electoral Perú 12/04/2026</p>
+                        <p class="whitepaper-description">Publicado 09/04/2026</p>
+                        <a href="whitepapers/predictor-peru-2026.pdf" class="download-button" download>
+                            <svg class="download-icon" viewBox="0 0 24 24" width="20" height="20">
+                                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+                            </svg>
+                            Descargar PDF
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+                <div class="contact-content">
+                    <div class="security-badge">
+                        <svg class="shield-icon" viewBox="0 0 24 24" width="32" height="32">
+                            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                        </svg>
+                        <span class="badge-text">Seguro & Privado</span>
+                    </div>
+                    <div class="email-container">
+                        <span class="email-label">Correo electrónico:</span>
+                        <a href="mailto:stratia.laboratories@gmail.com" class="email-link" id="email-link">
+                            stratia.laboratories@gmail.com
+                        </a>
+                    </div>
+                    <div class="copy-tooltip" id="copy-tooltip">Copiado al portapapeles</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="section">
+        <div class="container">
+            <p class="footer-text">&copy; 2025 STRAT.IA Technologies. Todos los derechos reservados.</p>
+            <p class="footer-subtext">Construido con seguridad en mente</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
